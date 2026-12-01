@@ -52,7 +52,7 @@ ul {
 /* ----- classes reutilizáveis ----- */
 .titulo-pagina {
   text-align: center;
-  text-transform: uppercase;
+  
   letter-spacing: 2px;
   margin-bottom: 24px;
   color: var(--menospreto);

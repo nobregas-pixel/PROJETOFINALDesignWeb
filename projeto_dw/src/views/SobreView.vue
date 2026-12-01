@@ -1,6 +1,13 @@
+<script setup>
+  import sobreimg from '../assets/sobreimg1.jpg'
+</script>
+
 <template>
   <div class="pagina">
     <article>
+      <div class="imagemsobre">
+        <RouterLink id="imagesobre" to="/catalogo"><img class="imgsobre" :src="sobreimg" alt=""></RouterLink>
+      </div>
       <h2 class="titulo-pagina">Sobre</h2>
 
       <section class="texto">
@@ -51,5 +58,9 @@ footer {
 
 footer p {
   color: var(--claro);
+}
+.imgsobre{
+  max-width: 100%;
+  margin-bottom: 2rem;
 }
 </style>

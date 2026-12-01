@@ -18,11 +18,7 @@ const carrinhoStore = useCarrinhoStore()
         <li><RouterLink to="/catalogo">Catálogo</RouterLink></li>
         <li><RouterLink to="/cadastro">Cadastro</RouterLink></li>
         <li><RouterLink to="/sobre">Sobre</RouterLink></li>
-        <li>
-          <RouterLink to="/carrinho">
-            Carrinho <span class="contador">{{ carrinhoStore.quantidadeTotal }}</span>
-          </RouterLink>
-        </li>
+        <li><RouterLink to="/carrinho">Carrinho</RouterLink></li>
       </ul>
     </nav>
   </header>
@@ -75,17 +71,8 @@ nav a:hover {
 
 nav a.router-link-exact-active {
   background: var(--ambar);
-  color: var(--preto);
+  color: var(--menospreto);
 }
 
-.contador {
-  display: inline-block;
-  min-width: 22px;
-  padding: 0 6px;
-  border-radius: 11px;
-  background: var(--preto);
-  color: var(--ambar);
-  text-align: center;
-  font-size: 0.85rem;
-}
+
 </style>
