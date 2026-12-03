@@ -25,7 +25,6 @@ const opcoesOrdem = [
 ]
 
 const itensExibidos = computed(() => {
-  // [...] faz uma cópia, para o sort não mudar a lista original da store
   const lista =
     filtro.value === 'favoritos'
       ? itensStore.itens.filter((item) => favoritosStore.ehFavorito(item.id))
@@ -119,7 +118,6 @@ const itensExibidos = computed(() => {
   border-radius: var(--raio);
 }
 
-/* abre ao passar o mouse ou quando o botão recebe foco (toque no celular) */
 .filtros:hover .menu,
 .filtros:focus-within .menu {
   display: flex;

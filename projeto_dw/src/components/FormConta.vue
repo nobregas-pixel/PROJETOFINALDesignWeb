@@ -53,7 +53,7 @@ function sairDaConta() {
     </div>
 
     <div class="campo">
-      <label for="tamanho-conta">Tamanho preferido</label>
+      <label for="tamanho-conta">Tamanho</label>
       <select id="tamanho-conta" v-model="tamanho">
         <option>P</option>
         <option>M</option>
@@ -62,9 +62,6 @@ function sairDaConta() {
       </select>
     </div>
 
-    <!-- <button id="atualizarecriar" class="botao" type="submit">
-      {{ usuarioStore.logado ? 'Atualizar conta' : 'Criar conta' }}
-    </button> -->
     <button v-if="usuarioStore.logado" id="atualizar" class="botao" type="submit">Atualizar conta</button>
 
     <button v-else id="criar" class="botao" type="submit">Criar conta</button>

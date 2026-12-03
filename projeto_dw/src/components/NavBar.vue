@@ -1,5 +1,4 @@
 <script setup>
-import logo from '@/assets/logo.png'
 import { useCarrinhoStore } from '@/stores/carrinho'
 
 const carrinhoStore = useCarrinhoStore()
@@ -41,10 +40,6 @@ header {
   display: flex;
   align-items: center;
   gap: 12px;
-}
-
-.marca img {
-  height: 48px;
 }
 
 h1 {

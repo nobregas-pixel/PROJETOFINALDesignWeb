@@ -1,5 +1,5 @@
 <script setup>
-  import sobreimg from '../assets/sobreimg1.jpg'
+  import sobreimg from '../assets/images/sobreimg1.jpg'
 </script>
 
 <template>
@@ -20,12 +20,7 @@
         </p>
       </section>
     </article>
-    <footer>
-      <p>sac@ordostudios.com.br</p>
-      <p>(11) 93624-7478</p>
-      <p>De segunda a sexta-feira, das 9h às 18h (horário de Brasília), exceto feriados nacionais.</p>
-
-    </footer>
+    
   </div>
 </template>
 
@@ -48,19 +43,4 @@ article {
   flex: 1;
 }
 
-footer {
-  background-color: var(--menospreto);
-  padding: 1.5rem;
-  margin-top: 2rem;
-  width: 100vw;
-  margin-left: calc(50% - 50vw);
-}
-
-footer p {
-  color: var(--claro);
-}
-.imgsobre{
-  max-width: 100%;
-  margin-bottom: 2rem;
-}
 </style>

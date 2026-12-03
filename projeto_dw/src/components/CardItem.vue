@@ -1,7 +1,6 @@
 <script setup>
 import { formatarPreco } from '@/utils/formatarPreco'
 
-// carrega todos os .webp da pasta de uma vez
 const arquivos = require.context('../assets/images/itens', false, /\.webp$/)
 
 function pegarImagem(nome) {

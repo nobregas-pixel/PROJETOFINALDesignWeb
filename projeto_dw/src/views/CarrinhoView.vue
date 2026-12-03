@@ -1,7 +1,7 @@
 <script setup>
 import { useCarrinhoStore } from '@/stores/carrinho'
 import { formatarPreco } from '@/utils/formatarPreco'
-import carrinho from '../assets/carrinho1.png'
+import carrinho from '../assets/images/carrinho1.png'
 
 const carrinhoStore = useCarrinhoStore()
 </script>

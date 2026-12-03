@@ -4,7 +4,7 @@ import CardItem from '@/components/CardItem.vue'
 import { useItensStore } from '@/stores/itens'
 import { useUsuarioStore } from '@/stores/usuario'
 import { useFavoritosStore } from '@/stores/favoritos'
-import menuprincipal from '../assets/imagemhome3.jpg'
+import menuprincipal from '../assets/images/imagemhome3.jpg'
 
 const itensStore = useItensStore()
 const usuarioStore = useUsuarioStore()
